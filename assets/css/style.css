@@ -13,6 +13,22 @@ header {
   text-align: center;
 }
 
+#toggle-tema {
+  background-color: rgb(133, 196, 255);
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+#toggle-tema:hover {
+  background-color: rgb(68, 164, 255);
+}
+
 main {
   flex: 1;
   background-color: white;
@@ -111,6 +127,62 @@ footer a {
   text-decoration: none;
   color: black;
   font-weight: bold;
+}
+
+/* =======================
+   MODO ESCURO
+========================== */
+.dark-mode {
+  color: #ffffff;
+}
+
+.dark-mode header {
+  background-color: rgb(0, 56, 109);
+  color: #ffffff;
+}
+
+.dark-mode #toggle-tema {
+  background-color: rgb(0, 26, 51);
+  color: #fff;
+}
+
+.dark-mode #toggle-tema:hover {
+  background-color: rgb(0, 0, 0);
+}
+
+.dark-mode section {
+  background-color: #000000;
+}
+
+.dark-mode li {
+  background-color: #414141;
+  border-left: 4px solid #fff;
+  border-left: 4px solid rgb(0, 56, 109);
+}
+
+.dark-mode li:hover {
+  background-color: rgb(0, 26, 51);
+  color: #fff;
+}
+
+.dark-mode #contato a {
+  color: rgb(0, 56, 109);
+  border: 2px solid rgb(0, 56, 109);
+}
+
+.dark-mode #contato a:hover {
+  background-color: rgb(0, 56, 109);
+  color: #ffffff;
+}
+
+.dark-mode footer {
+  background-color: rgb(0, 56, 109);
+  color: #ffffff;
+}
+
+.dark-mode #titulo-sobre-mim,
+.dark-mode #titulo-meus-hobbies {
+  border-bottom: 2px solid rgb(0, 56, 109);
 }
 
 /* =======================
